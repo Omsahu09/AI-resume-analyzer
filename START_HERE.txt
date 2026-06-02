@@ -1,0 +1,82 @@
+🔥 DO THIS NOW - 3 SIMPLE STEPS 🔥
+
+═══════════════════════════════════════════════════════════════
+
+⏱️  TOTAL TIME: 5 MINUTES
+
+═══════════════════════════════════════════════════════════════
+
+👉 STEP 1: CREATE GITHUB REPOSITORY (2 minutes)
+─────────────────────────────────────────────────
+
+Go to: https://github.com/new
+
+Fill:
+  • Name: ai-resume-analyzer
+  • Description: AI Resume Analyzer (optional)
+  • Public: YES ✅
+
+Don't check "Initialize with README"
+
+Click: Create Repository
+
+✅ You'll get a URL like: https://github.com/YOUR_USERNAME/ai-resume-analyzer.git
+
+COPY THIS URL! ← VERY IMPORTANT
+
+═══════════════════════════════════════════════════════════════
+
+👉 STEP 2: OPEN PowerShell IN PROJECT FOLDER
+─────────────────────────────────────────────
+
+Navigate to: C:\Users\Omsah\OneDrive\Documents\AI Resume analyzer
+
+Right-click in folder → Open PowerShell Here
+
+(Or: Win + X → Windows PowerShell)
+
+═══════════════════════════════════════════════════════════════
+
+👉 STEP 3: RUN THIS COMMAND (paste and press Enter)
+──────────────────────────────────────────────────
+
+.\upload-github.ps1 -RepoURL "https://github.com/YOUR_USERNAME/ai-resume-analyzer.git"
+
+⚠️  REPLACE "YOUR_USERNAME" with your actual GitHub username!
+
+Example:
+.\upload-github.ps1 -RepoURL "https://github.com/omsr/ai-resume-analyzer.git"
+
+═══════════════════════════════════════════════════════════════
+
+⏱️  WAIT 30 SECONDS... DONE! 🎉
+
+═══════════════════════════════════════════════════════════════
+
+✅ Your repo is now LIVE on GitHub!
+
+Access it at: https://github.com/YOUR_USERNAME/ai-resume-analyzer
+
+═══════════════════════════════════════════════════════════════
+
+IF YOU GET ERROR "Upload-github.ps1 is not digitally signed":
+
+Run this first:
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+Then run the upload command again.
+
+═══════════════════════════════════════════════════════════════
+
+DONE! Now you can:
+
+✅ Add to your resume
+✅ Share on LinkedIn  
+✅ Show to recruiters
+✅ Use for placement interviews
+
+═══════════════════════════════════════════════════════════════
+
+Questions? Check: QUICK_UPLOAD.md
+
+═══════════════════════════════════════════════════════════════

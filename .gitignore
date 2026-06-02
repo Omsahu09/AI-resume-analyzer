@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+server/uploads/*
+!server/uploads/.gitkeep
+server/data/analyses.json
+.DS_Store
+Thumbs.db
